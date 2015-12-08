@@ -1,3 +1,5 @@
 Remember kids that if you need to see what the POS tags in NLTK mean you can always pull up your command prompt/ terminal screen and type
 
-    ntlk.help.upenn_tagset()
+#+BEGIN_EXAMPLE
+ntlk.help.upenn_tagset()
+#+END_EXAMPLE
