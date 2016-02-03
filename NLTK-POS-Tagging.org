@@ -1,4 +1,4 @@
-Remember kids that if you need to see what the POS tags in NLTK mean you can always pull up your command prompt/ terminal screen and type
+We use a lot of POS tagging in this tool kit. If you want to see what each of the abbreviated POS tags means you can run the following python script
 
 #+BEGIN_EXAMPLE
 import nltk
